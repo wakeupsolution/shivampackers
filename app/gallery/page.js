@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import GalleryGrid from "@/components/GalleryGrid";
+import { getGalleryImages } from "@/app/lib/gallery";
 import { ChevronRight, ArrowUpRight, Images } from "lucide-react";
 
 export const metadata = {
@@ -8,15 +10,11 @@ export const metadata = {
     "Explore photos of packing, house shifting, office relocation and transportation services by Shivam Packers and Movers in Chennai.",
 };
 
-const galleryImages = Array.from({ length: 8 }, (_, index) => ({
-  src: `/gallery/gallery-${index + 1}.jpg`,
-  alt: `Shivam Packers and Movers gallery image ${index + 1}`,
-}));
+export default async function GalleryPage() {
+  const galleryImages = await getGalleryImages();
 
-export default function GalleryPage() {
   return (
     <main className="bg-white">
-
       {/* PAGE BANNER */}
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
         <Image
@@ -57,7 +55,6 @@ export default function GalleryPage() {
       {/* GALLERY SECTION */}
       <section className="px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
-
           {/* SECTION HEADING */}
           <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div>
@@ -71,8 +68,8 @@ export default function GalleryPage() {
               </h2>
 
               <p className="mt-3 max-w-2xl text-sm leading-7 text-gray-500 sm:text-base">
-                Take a look at our relocation projects, professional packing
-                and transportation services.
+                Take a look at our relocation projects, professional packing and
+                transportation services.
               </p>
             </div>
 
@@ -86,22 +83,7 @@ export default function GalleryPage() {
           </div>
 
           {/* IMAGE GRID */}
-          <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-            {galleryImages.map((image, index) => (
-              <div
-                key={image.src}
-                className="group relative aspect-[4/5] overflow-hidden rounded-xl bg-gray-100"
-              >
-                <Image
-                  src={image.src}
-                  alt={image.alt}
-                  fill
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover transition duration-700 group-hover:scale-110"
-                />
-              </div>
-            ))}
-          </div>
+          <GalleryGrid images={galleryImages} />
 
           {/* BOTTOM CONTENT */}
           <div className="mt-14 rounded-2xl bg-[#f4f7fb] px-6 py-10 text-center sm:px-10">
@@ -110,8 +92,8 @@ export default function GalleryPage() {
             </h3>
 
             <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-gray-600">
-              Let our professional team make your relocation simple, safe
-              and stress-free.
+              Let our professional team make your relocation simple, safe and
+              stress-free.
             </p>
 
             <Link
@@ -122,7 +104,6 @@ export default function GalleryPage() {
               <ArrowUpRight size={18} />
             </Link>
           </div>
-
         </div>
       </section>
     </main>

@@ -18,9 +18,8 @@ import {
 import HeroSection from "@/components/HeroSection";
 import VideoReels from "@/components/VideoReels";
 import ContactSection from "@/components/ContactSection";
-import ImageGallery from "@/components/ImageGallery";
-
-
+import GalleryGrid from "@/components/GalleryGrid";
+import { getGalleryImages } from "@/app/lib/gallery";
 const services = [
   {
     number: "01",
@@ -78,7 +77,8 @@ const services = [
   },
 ];
 
-export default function Home() {
+export default  async function Home() {
+  const galleryImages = await getGalleryImages();
   return (
     <main className="overflow-hidden">
 
@@ -592,7 +592,8 @@ export default function Home() {
 </section>
         <VideoReels />
          <ContactSection />
-<ImageGallery />
+  <GalleryGrid images={galleryImages} />
+
     </main>
   );
 }

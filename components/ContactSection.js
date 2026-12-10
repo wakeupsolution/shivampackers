@@ -56,7 +56,7 @@ Message: ${form.message}
 `;
 
     const whatsappURL = `https://wa.me/919003107804?text=${encodeURIComponent(
-      whatsappMessage
+      whatsappMessage,
     )}`;
 
     window.open(whatsappURL, "_blank");
@@ -68,16 +68,13 @@ Message: ${form.message}
 
   return (
     <section className="relative overflow-hidden bg-[#f5f7fb] py-20 lg:py-10">
-
       {/* Background decoration */}
       <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-blue-100/60 blur-3xl" />
       <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-red-100/40 blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-
         {/* Section Heading */}
         <div className="mx-auto mb-14 max-w-2xl text-center">
-
           <span className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[2px] text-[#04367d] shadow-sm">
             <span className="h-2 w-2 rounded-full bg-[#bd1117]" />
             Get In Touch
@@ -90,24 +87,21 @@ Message: ${form.message}
           </h2>
 
           <p className="mt-5 text-sm leading-7 text-gray-500 sm:text-base">
-            Planning to relocate your home or office? Tell us about your
-            moving requirements. Our team is ready to help make your
-            relocation simple and hassle-free.
+            Planning to relocate your home or office? Tell us about your moving
+            requirements. Our team is ready to help make your relocation simple
+            and hassle-free.
           </p>
         </div>
 
         {/* Main Contact Card */}
         <div className="grid overflow-hidden rounded-[28px] bg-white shadow-[0_25px_80px_rgba(4,54,125,0.10)] lg:grid-cols-[0.85fr_1.35fr]">
-
           {/* LEFT CONTACT PANEL */}
           <div className="relative overflow-hidden bg-[#04367d] p-8 text-white sm:p-10 lg:p-12">
-
             {/* Decorative circles */}
             <div className="absolute -right-24 -top-20 h-72 w-72 rounded-full border-[35px] border-white/5" />
             <div className="absolute -bottom-32 -left-24 h-80 w-80 rounded-full border-[40px] border-white/5" />
 
             <div className="relative z-10">
-
               <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10">
                 <Truck size={30} className="text-white" />
               </div>
@@ -118,13 +112,12 @@ Message: ${form.message}
               </h3>
 
               <p className="mt-5 text-sm leading-7 text-blue-100">
-                From careful packing to safe transportation, we are here
-                to support your relocation journey.
+                From careful packing to safe transportation, we are here to
+                support your relocation journey.
               </p>
 
               {/* Contact Details */}
               <div className="mt-10 space-y-7">
-
                 <a
                   href="tel:+919003107804"
                   className="group flex items-start gap-4"
@@ -134,12 +127,8 @@ Message: ${form.message}
                   </div>
 
                   <div>
-                    <p className="text-xs font-medium text-blue-200">
-                      Call Us
-                    </p>
-                    <p className="mt-1 text-base font-bold">
-                      +91 90031 07804
-                    </p>
+                    <p className="text-xs font-medium text-blue-200">Call Us</p>
+                    <p className="mt-1 text-base font-bold">+91 90031 07804</p>
                   </div>
                 </a>
 
@@ -192,7 +181,6 @@ Message: ${form.message}
                     </p>
                   </div>
                 </div>
-
               </div>
 
               {/* WhatsApp Button */}
@@ -211,21 +199,17 @@ Message: ${form.message}
               <div className="mt-8 flex items-center gap-3 border-t border-white/15 pt-7">
                 <ShieldCheck size={27} className="shrink-0 text-blue-200" />
                 <div>
-                  <p className="text-sm font-bold">
-                    Moving Since 2019
-                  </p>
+                  <p className="text-sm font-bold">Moving Since 2019</p>
                   <p className="mt-1 text-xs text-blue-200">
                     Professional packing and moving services
                   </p>
                 </div>
               </div>
-
             </div>
           </div>
 
           {/* RIGHT FORM PANEL */}
           <div className="p-7 sm:p-10 lg:p-12">
-
             <div className="mb-8">
               <span className="text-xs font-bold uppercase tracking-[2px] text-[#bd1117]">
                 Request a Free Quote
@@ -236,16 +220,14 @@ Message: ${form.message}
               </h3>
 
               <p className="mt-3 text-sm leading-6 text-gray-500">
-                Fill in your details below. Our team will receive your
-                enquiry through WhatsApp.
+                Fill in your details below. Our team will receive your enquiry
+                through WhatsApp.
               </p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-5">
-
               {/* Name and Phone */}
               <div className="grid gap-5 sm:grid-cols-2">
-
                 <div>
                   <label className="mb-2 block text-sm font-semibold text-gray-700">
                     Full Name <span className="text-red-500">*</span>
@@ -278,12 +260,10 @@ Message: ${form.message}
                     required
                   />
                 </div>
-
               </div>
 
               {/* Email and Service */}
               <div className="grid gap-5 sm:grid-cols-2">
-
                 <div>
                   <label className="mb-2 block text-sm font-semibold text-gray-700">
                     Email Address
@@ -320,12 +300,10 @@ Message: ${form.message}
                     <option>Car Transportation</option>
                   </select>
                 </div>
-
               </div>
 
               {/* Pickup and Delivery */}
               <div className="grid gap-5 sm:grid-cols-2">
-
                 <div>
                   <label className="mb-2 block text-sm font-semibold text-gray-700">
                     Pickup Location <span className="text-red-500">*</span>
@@ -357,7 +335,6 @@ Message: ${form.message}
                     required
                   />
                 </div>
-
               </div>
 
               {/* Moving Date */}
@@ -369,7 +346,7 @@ Message: ${form.message}
                 <input
                   type="date"
                   name="date"
-                  min={new Date().toISOString().split("T")[0]}
+                  // min={new Date().toISOString().split("T")[0]}
                   value={form.date}
                   onChange={updateForm}
                   className={inputClass}
@@ -408,11 +385,8 @@ Message: ${form.message}
                 <ShieldCheck size={15} className="text-green-600" />
                 Your details will be included in your WhatsApp enquiry.
               </div>
-
             </form>
-
           </div>
-
         </div>
       </div>
     </section>
