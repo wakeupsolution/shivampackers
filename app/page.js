@@ -17,7 +17,8 @@ import HeroSection from "@/components/HeroSection";
 import VideoReels from "@/components/VideoReels";
 import ContactSection from "@/components/ContactSection";
 import HomeSection from "@/components/HomeSection";
-
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 const services = [
   {
     number: "01",

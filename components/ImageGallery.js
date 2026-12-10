@@ -136,7 +136,7 @@ export default function ImageGallery({ images = [] }) {
             {visibleImages.map((item, index) => (
               <button
                 type="button"
-                key={`${item.url}-${currentIndex}-${index}`}
+                key={`${item.src}-${currentIndex}-${index}`}
                 onClick={() => setSelectedImage(item)}
                 aria-label={`View ${item.filename}`}
                 className="group relative block aspect-[4/5] w-full overflow-hidden rounded-2xl bg-gray-100 text-left"

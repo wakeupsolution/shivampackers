@@ -3,6 +3,8 @@ import Link from "next/link";
 import GalleryGrid from "@/components/GalleryGrid";
 import { getGalleryImages } from "@/app/lib/gallery";
 import { ChevronRight, ArrowUpRight, Images } from "lucide-react";
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 export const metadata = {
   title: "Gallery | Shivam Packers and Movers Chennai",

@@ -9,7 +9,7 @@ export async function getGalleryImages() {
     }
 
     const response = await fetch(apiUrl, {
-      next: { revalidate: 300 },
+         cache: "no-store",
     });
 
     if (!response.ok) {
