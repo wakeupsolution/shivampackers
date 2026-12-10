@@ -4,12 +4,14 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Images, X } from "lucide-react";
 
-export default function ImageGallery() {
+export default function ImageGallery({ images = [] }) {
+    const galleryImages = images;
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedImage, setSelectedImage] = useState(null);
   const [isPaused, setIsPaused] = useState(false);
 
   const totalImages = galleryImages.length;
+
 
   const nextSlide = () => {
     setCurrentIndex((prev) => (prev + 1) % totalImages);
@@ -66,7 +68,9 @@ export default function ImageGallery() {
     };
 
     window.addEventListener("keydown", handleKeyDown);
-
+  if (totalImages === 0) {
+  return null;
+}
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [selectedImage, totalImages]);
 
@@ -138,8 +142,8 @@ export default function ImageGallery() {
                 className="group relative block aspect-[4/5] w-full overflow-hidden rounded-2xl bg-gray-100 text-left"
               >
                 <Image
-                  src={item.src}
-                  alt={item.title}
+                  src={item.url}
+                  alt={item.filename }
                   fill
                   priority={index < 4}
                   sizes="(max-width: 767px) 50vw, 25vw"

@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -18,8 +16,8 @@ import {
 import HeroSection from "@/components/HeroSection";
 import VideoReels from "@/components/VideoReels";
 import ContactSection from "@/components/ContactSection";
-import GalleryGrid from "@/components/GalleryGrid";
-import { getGalleryImages } from "@/app/lib/gallery";
+import HomeSection from "@/components/HomeSection";
+
 const services = [
   {
     number: "01",
@@ -78,7 +76,7 @@ const services = [
 ];
 
 export default  async function Home() {
-  const galleryImages = await getGalleryImages();
+  // const galleryImages = await getGalleryImages();
   return (
     <main className="overflow-hidden">
 
@@ -592,8 +590,7 @@ export default  async function Home() {
 </section>
         <VideoReels />
          <ContactSection />
-  <GalleryGrid images={galleryImages} />
-
+  <HomeSection />
     </main>
   );
 }

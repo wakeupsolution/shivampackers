@@ -1,11 +1,16 @@
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    agentFeedback: true,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "access.wakeupsolution.in",
+        port: "",
+        pathname: "/api/public/media/**",
+      },
+    ],
   },
-
-  cacheComponents: true,
-  partialPrefetching: true,
 };
 
 export default nextConfig;

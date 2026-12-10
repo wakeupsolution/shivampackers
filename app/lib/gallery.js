@@ -27,7 +27,7 @@ export async function getGalleryImages() {
     return data.media.map((item) => ({
       id: item.id,
       filename: item.filename,
-       url: `https://admin.sribalajistores.com/api/public/media/${item.id}`,
+       url: `https://access.wakeupsolution.in/api/public/media/${item.id}`,
     }));
   } catch (error) {
     console.error("Gallery fetch error:", error);
