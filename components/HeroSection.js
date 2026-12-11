@@ -76,112 +76,103 @@ export default function HeroSection() {
         <div className="grid min-h-[650px] items-center lg:grid-cols-[0.95fr_1.05fr]">
 
           {/* LEFT CONTENT */}
-          <div className="relative z-20 py-16 lg:py-20">
+         
+<div className="relative z-20 py-16 lg:py-20">
 
-            {/* LABEL */}
-            <div className="mb-7 flex items-center gap-3">
+  {/* LABEL */}
+  <div className="mb-7 flex items-center gap-3">
+    <span className="h-7 w-1 rounded-full bg-[#bd1117]" />
 
-              <span className="h-7 w-1 rounded-full bg-[#bd1117]" />
+    <span className="text-xs font-extrabold uppercase tracking-[2px] text-[#04367d] sm:text-sm">
+      Trusted Packers & Movers Across India
+    </span>
+  </div>
 
-              <span className="text-xs font-extrabold uppercase tracking-[2px] text-[#04367d] sm:text-sm">
-                Trusted Packers & Movers in Chennai
-              </span>
+  {/* HEADING */}
+  <h1 className="max-w-[620px] text-[42px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#04367d] sm:text-5xl lg:text-[57px] xl:text-[63px]">
 
-            </div>
+    Relocate Anywhere
+    <br />
 
-            {/* HEADING */}
-            <h1 className="max-w-[620px] text-[42px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#04367d] sm:text-5xl lg:text-[57px] xl:text-[63px]">
+    Across India with
 
-              Relocate Your Home
-              <br />
+    <span className="mt-1 block text-[#bd1117]">
+      Complete Peace
+      <br className="hidden sm:block" />
+      of Mind.
+    </span>
 
-              or Office with
+  </h1>
 
-              <span className="mt-1 block text-[#bd1117]">
-                Complete Peace
-                <br className="hidden sm:block" />
-                of Mind.
-              </span>
+  {/* DESCRIPTION */}
+  <p className="mt-7 max-w-[490px] text-base leading-8 text-slate-600 sm:text-lg">
+    From local shifting to long-distance relocation, we provide
+    professional packing, secure transportation and timely delivery
+    across India. Move your home or office with confidence and care.
+  </p>
 
-            </h1>
+  {/* TRUST FEATURES */}
+  <div className="mt-8 flex flex-wrap gap-x-6 gap-y-5">
 
-            {/* DESCRIPTION */}
-            <p className="mt-7 max-w-[490px] text-base leading-8 text-slate-600 sm:text-lg">
-              Professional packing, safe handling and timely delivery.
-              We make every relocation organised, secure and stress-free,
-              so you can focus on your new beginning.
-            </p>
+    <div className="flex items-center gap-3">
+      <ShieldCheck size={27} className="shrink-0 text-[#bd1117]" />
+      <span className="text-sm font-bold text-[#172b4d]">
+        Safe & Secure
+        <br />
+        Transportation
+      </span>
+    </div>
 
-            {/* TRUST FEATURES */}
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-5">
+    <div className="h-10 w-px bg-slate-300" />
 
-              <div className="flex items-center gap-3">
-                <ShieldCheck
-                  size={27}
-                  className="shrink-0 text-[#bd1117]"
-                />
-                <span className="text-sm font-bold text-[#172b4d]">
-                  Safe & Secure
-                  <br />
-                  Handling
-                </span>
-              </div>
+    <div className="flex items-center gap-3">
+      <Truck size={27} className="shrink-0 text-[#bd1117]" />
+      <span className="text-sm font-bold text-[#172b4d]">
+        Pan India
+        <br />
+        Delivery
+      </span>
+    </div>
 
-              <div className="h-10 w-px bg-slate-300" />
+    <div className="h-10 w-px bg-slate-300" />
 
-              <div className="flex items-center gap-3">
-                <Truck
-                  size={27}
-                  className="shrink-0 text-[#bd1117]"
-                />
-                <span className="text-sm font-bold text-[#172b4d]">
-                  On-Time
-                  <br />
-                  Delivery
-                </span>
-              </div>
+    <div className="flex items-center gap-3">
+      <Users size={27} className="shrink-0 text-[#bd1117]" />
+      <span className="text-sm font-bold text-[#172b4d]">
+        Professional
+        <br />
+        Moving Team
+      </span>
+    </div>
 
-              <div className="h-10 w-px bg-slate-300" />
+  </div>
 
-              <div className="flex items-center gap-3">
-                <Users
-                  size={27}
-                  className="shrink-0 text-[#bd1117]"
-                />
-                <span className="text-sm font-bold text-[#172b4d]">
-                  Professional
-                  <br />
-                  Team
-                </span>
-              </div>
+  {/* BUTTONS */}
+  <div className="mt-10 flex flex-wrap gap-4">
 
-            </div>
+    <Link
+      href="/contact"
+      className="group flex items-center gap-5 rounded-full bg-[#bd1117] py-3 pl-7 pr-3 text-sm font-bold text-white shadow-lg shadow-red-900/15 transition-all duration-300 hover:-translate-y-1 hover:bg-[#a20d13] sm:text-base"
+    >
+      Get a Moving Estimate
 
-            {/* BUTTONS */}
-            <div className="mt-10 flex flex-wrap gap-4">
+      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#bd1117] transition-transform duration-300 group-hover:rotate-45">
+        <ArrowUpRight size={21} />
+      </span>
+    </Link>
 
-              <Link
-                href="/contact"
-                className="group flex items-center gap-5 rounded-full bg-[#bd1117] py-3 pl-7 pr-3 text-sm font-bold text-white shadow-lg shadow-red-900/15 transition-all duration-300 hover:-translate-y-1 hover:bg-[#a20d13] sm:text-base"
-              >
-                Get a Moving Estimate
+    <Link
+      href="/services"
+      className="flex items-center gap-3 rounded-full border border-[#04367d]/30 bg-white/80 px-7 py-4 text-sm font-bold text-[#04367d] transition-all duration-300 hover:bg-[#04367d] hover:text-white sm:text-base"
+    >
+      Explore Services
+      <ArrowRight size={18} />
+    </Link>
 
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#bd1117] transition-transform duration-300 group-hover:rotate-45">
-                  <ArrowUpRight size={21} />
-                </span>
-              </Link>
+  </div>
 
-              <Link
-                href="/services"
-                className="flex items-center gap-3 rounded-full border border-[#04367d]/30 bg-white/80 px-7 py-4 text-sm font-bold text-[#04367d] transition-all duration-300 hover:bg-[#04367d] hover:text-white sm:text-base"
-              >
-                Explore Services
-                <ArrowRight size={18} />
-              </Link>
+</div>
 
-            </div>
-
-          </div>
 
           {/* RIGHT VISUAL */}
           <div className="relative flex min-h-[460px] items-center justify-center lg:min-h-[650px]">
