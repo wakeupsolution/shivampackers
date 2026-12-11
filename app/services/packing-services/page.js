@@ -14,9 +14,10 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Packing Services in Chennai | Shivam Packers and Movers Chennai",
+  title: "Packing Services in Chennai | Shivam Packers",
+
   description:
-    "Professional packing services in Chennai for household and office relocation. Safe packing of furniture, appliances, electronics and valuable belongings.",
+    "Professional packing services from Chennai across India. Safe packing of furniture, appliances and electronics. Call 90031 07804 or 73581 91109.",
 };
 
 export default function PackingServicesPage() {

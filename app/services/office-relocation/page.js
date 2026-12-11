@@ -14,9 +14,10 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Office Relocation Services in Chennai | Shivam Packers and Movers Chennai",
+  title: "Office Relocation Services in Chennai | Shivam Packers",
+
   description:
-    "Professional office relocation services in Chennai. We provide office packing, furniture shifting, IT equipment transportation and organised commercial relocation.",
+    "Professional office relocation from Chennai across India. Office packing, furniture shifting and IT equipment transport. Call 90031 07804 or 73581 91109.",
 };
 
 export default function OfficeRelocationPage() {

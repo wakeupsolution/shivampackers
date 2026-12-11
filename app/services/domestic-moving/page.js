@@ -14,9 +14,10 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Domestic Moving Services in Chennai | Shivam Packers and Movers Chennai",
+  title: "Domestic Moving Services in Chennai | Shivam Packers",
+
   description:
-    "Reliable domestic moving services in Chennai for household and office relocation across India. Professional packing, loading, transportation and unloading services.",
+    "Domestic moving services from Chennai across India. Get professional packing, loading, transportation and unloading. Call 90031 07804 or 73581 91109.",
 };
 
 export default function DomesticMovingPage() {

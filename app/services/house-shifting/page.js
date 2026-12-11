@@ -13,11 +13,12 @@
     CheckCircle2,
     } from "lucide-react";
 
-    export const metadata = {
-    title: "House Shifting Services in Chennai | Shivam Packers and Movers Chennai",
-    description:
-        "Professional house shifting services in Chennai, including household packing, loading, transportation and relocation by Shivam Packers and Movers Chennai.",
-    };
+ export const metadata = {
+  title: "House Shifting Services in Chennai | Shivam Packers",
+
+  description:
+    "House shifting services across India from Chennai. Professional packing, loading and relocation. Call 90031 07804 or 73581 91109.",
+};
 
     export default function HouseShiftingPage() {
     return (

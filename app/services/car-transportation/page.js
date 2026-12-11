@@ -14,9 +14,10 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Car Transportation Services in Chennai | Shivam Packers and Movers Chennai",
+  title: "Car Transportation Services in Chennai | Shivam Packers",
+
   description:
-    "Safe and reliable car transportation services in Chennai. Professional car loading, secure vehicle transportation and delivery for local and interstate relocation across India.",
+    "Safe car transportation from Chennai across India. Professional vehicle loading, secure transport and delivery. Call 90031 07804 or 73581 91109.",
 };
 
 export default function CarTransportationPage() {

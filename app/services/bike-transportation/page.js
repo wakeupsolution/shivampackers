@@ -14,9 +14,10 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Bike Transportation Services in Chennai | Shivam Packers and Movers Chennai",
+  title: "Bike Transportation Services in Chennai | Shivam Packers",
+
   description:
-    "Safe and reliable bike transportation services in Chennai. Professional motorcycle packing, loading and transportation for local and intercity relocation across India.",
+    "Safe bike transportation from Chennai across India. Professional motorcycle packing, loading and secure delivery. Call 90031 07804 or 73581 91109.",
 };
 
 export default function BikeTransportationPage() {
