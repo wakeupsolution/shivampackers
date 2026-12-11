@@ -23,7 +23,7 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/",
+    href: "https://www.instagram.com/shivampackers.4919?lqvp=MWoydHMxYzVscnRibA%3D%3D",
     color: "bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600",
     icon: <FaInstagram size={23} />,
   },

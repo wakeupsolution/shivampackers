@@ -29,7 +29,7 @@ export default function ContactPage() {
       {/* BANNER */}
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
         <Image
-          src="/house-shifting-banner.jpg"
+          src="/alterimage.jpg"
           alt="Shivam Packers and Movers Chennai"
           fill
           priority
@@ -366,7 +366,7 @@ export default function ContactPage() {
           <div className="overflow-hidden rounded-2xl border border-gray-200">
             <iframe
               title="Shivam Packers and Movers Location"
-              src="https://www.google.com/maps?q=Thendral%20Nagar%20East%2C%20Thirumullaivoyal%2C%20Avadi%2C%20Tamil%20Nadu%20600062&output=embed"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.436959544602!2d80.13809580000002!3d13.134814800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526313a4b1e9a3%3A0xd46968f7a0093453!2sshivam%20packers%20and%20movers%20Chennai!5e0!3m2!1sen!2sin!4v1796965972548!5m2!1sen!2sin"
               width="100%"
               height="400"
               style={{ border: 0 }}

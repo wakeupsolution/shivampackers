@@ -28,7 +28,7 @@ export default function OfficeRelocationPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/office-relocation-banner.jpg"
+          src="/alterimage.jpg"
           alt="Office relocation services in Chennai"
           fill
           priority

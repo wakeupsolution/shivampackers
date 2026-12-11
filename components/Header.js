@@ -36,12 +36,12 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/",
+    href: "https://www.instagram.com/shivampackers.4919?lqvp=MWoydHMxYzVscnRibA%3D%3D",
     icon: FaInstagram,
   },
   {
     name: "YouTube",
-    href: "https://www.youtube.com/",
+    href: "https://www.youtube.com/@ShivamPackersMovers",
     icon: FaYoutube,
   },
 ];

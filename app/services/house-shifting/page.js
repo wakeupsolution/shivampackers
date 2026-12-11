@@ -32,7 +32,7 @@
             {/* Background Image */}
 
             <Image
-            src="/house-shifting-banner.jpg"
+            src="/alterimage.jpg"
             alt="House shifting services in Chennai"
             fill
             priority

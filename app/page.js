@@ -26,7 +26,7 @@ const services = [
     description:
       "Safe and reliable household relocation with professional packing and careful handling.",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900",
+      "/house-shifting-1.jpg",
     href: "/services/house-shifting",
   },
   {
@@ -35,7 +35,7 @@ const services = [
     description:
       "Organised office moving solutions designed to minimise business downtime.",
     image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900",
+      "/office-relocation-1.jpg",
     href: "/services/office-relocation",
   },
   {
@@ -44,7 +44,7 @@ const services = [
     description:
       "Quality packing materials and professional packing for complete item protection.",
     image:
-      "https://images.unsplash.com/photo-1607082349566-187342175e2f?w=900",
+      "/packing-services-1.jpg",
     href: "/services/packing-services",
   },
   {
@@ -53,7 +53,7 @@ const services = [
     description:
       "Dependable relocation services connecting cities and destinations across India.",
     image:
-      "https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=900",
+      "/domestic-moving-1.jpg",
     href: "/services/domestic-moving",
   },
   {
@@ -62,7 +62,7 @@ const services = [
     description:
       "Secure two-wheeler transportation with careful packing and handling.",
     image:
-      "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900",
+      "/bike-transportation-1.jpg",
     href: "/services/bike-transportation",
   },
   {
@@ -71,7 +71,7 @@ const services = [
     description:
       "Professional vehicle transportation with attention to safety and delivery.",
     image:
-      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900",
+      "/car-transportation-1.jpg",
     href: "/services/car-transportation",
   },
 ];
@@ -103,7 +103,7 @@ export default  async function Home() {
         <div className="relative h-[380px] sm:h-[480px] lg:h-[520px] rounded-[28px] overflow-hidden shadow-2xl">
 
           <Image
-            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200"
+            src="aboutimage.jpg"
             alt="Shivam Packers and Movers Chennai relocation service"
             fill
             unoptimized

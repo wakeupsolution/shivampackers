@@ -28,7 +28,7 @@ export default function PackingServicesPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/packing-services-banner.jpg"
+          src="/alterimage.jpg"
           alt="Professional packing services in Chennai"
           fill
           priority

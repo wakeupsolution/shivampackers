@@ -28,7 +28,7 @@ export default function BikeTransportationPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/bike-transportation-banner.jpg"
+          src="/alterimage.jpg"
           alt="Bike transportation services in Chennai"
           fill
           priority

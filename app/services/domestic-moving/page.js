@@ -28,7 +28,7 @@ export default function DomesticMovingPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/domestic-moving-banner.jpg"
+          src="/alterimage.jpg"
           alt="Domestic moving services in Chennai"
           fill
           priority
