@@ -17,7 +17,9 @@ import HeroSection from "@/components/HeroSection";
 import VideoReels from "@/components/VideoReels";
 import ContactSection from "@/components/ContactSection";
 import HomeSection from "@/components/HomeSection";
+import GoogleReviews from "@/components/googleReview";
 export const dynamic = "force-dynamic";
+
 export const revalidate = 0;
 const services = [
   {
@@ -104,7 +106,7 @@ export default  async function Home() {
 
           <Image
             src="aboutimage.jpg"
-            alt="Shivam Packers and Movers Chennai relocation service"
+            alt="Shivam Packers and Movers Chennai Chennai relocation service"
             fill
             unoptimized
             priority
@@ -170,7 +172,7 @@ export default  async function Home() {
         {/* Main Heading */}
         <h2 className="text-[32px] sm:text-[40px] lg:text-[38px] font-black text-[#04367d] leading-[1.15] tracking-tight">
 
-          Shivam Packers and Movers<span className="block text-[#bd1117] mt-2">Chennai
+          Shivam Packers and Movers Chennai<span className="block text-[#bd1117] mt-2">Chennai
           </span>
 
         </h2>
@@ -181,7 +183,7 @@ export default  async function Home() {
 
         {/* Description */}
         <p className="text-[15px] sm:text-base text-gray-600 leading-[1.9] mt-7">
-          Since 2019, Shivam Packers and Movers Chennai has been providing
+          Since 2019, Shivam Packers and Movers Chennai Chennai has been providing
           professional packing and moving solutions for households and
           businesses. With 7 years of experience in the relocation field,
           we focus on careful packing, safe handling and dependable
@@ -589,6 +591,7 @@ export default  async function Home() {
 
   </div>
 </section>
+<GoogleReviews />
         <VideoReels />
          <ContactSection />
   <HomeSection />

@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "About Us | Shivam Packers and Movers Chennai",
+  title: "About Us | Shivam Packers and Movers Chennai Chennai",
   description:
-    "Learn about Shivam Packers and Movers Chennai. Established in 2019, providing professional packing, household shifting, office relocation and transportation services.",
+    "Learn about Shivam Packers and Movers Chennai Chennai. Established in 2019, providing professional packing, household shifting, office relocation and transportation services.",
 };
 
 export default function AboutPage() {
@@ -110,7 +110,7 @@ export default function AboutPage() {
               </h1>
 
               <p className="mt-6 text-base leading-8 text-gray-600">
-                Welcome to Shivam Packers and Movers Chennai. Since 2019,
+                Welcome to Shivam Packers and Movers Chennai Chennai. Since 2019,
                 we have been providing packing, moving and relocation
                 services for households and businesses. Our focus is on
                 careful packing, safe handling and dependable transportation
@@ -196,7 +196,7 @@ export default function AboutPage() {
 
                 <Image
                   src="/aboutimage.jpg"
-                  alt="Shivam Packers and Movers Chennai"
+                  alt="Shivam Packers and Movers Chennai Chennai"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -264,7 +264,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="mt-5 text-base leading-8 text-gray-500">
-              Since 2019, Shivam Packers and Movers has focused on providing
+              Since 2019, Shivam Packers and Movers Chennai has focused on providing
               practical relocation solutions with careful planning,
               professional packing and dependable transportation.
             </p>

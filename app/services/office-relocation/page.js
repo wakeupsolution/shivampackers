@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Office Relocation Services in Chennai | Shivam Packers and Movers",
+  title: "Office Relocation Services in Chennai | Shivam Packers and Movers Chennai",
   description:
     "Professional office relocation services in Chennai. We provide office packing, furniture shifting, IT equipment transportation and organised commercial relocation.",
 };

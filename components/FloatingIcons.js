@@ -17,7 +17,7 @@ const socialLinks = [
   },
   {
     name: "Facebook",
-    href: "https://www.facebook.com/",
+    href: "https://www.facebook.com/share/1BHyTq81vQ/",
     color: "bg-[#1877F2]",
     icon: <FaFacebookF size={22} />,
   },

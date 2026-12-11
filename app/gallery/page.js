@@ -7,9 +7,9 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata = {
-  title: "Gallery | Shivam Packers and Movers Chennai",
+  title: "Gallery | Shivam Packers and Movers Chennai Chennai",
   description:
-    "Explore photos of packing, house shifting, office relocation and transportation services by Shivam Packers and Movers in Chennai.",
+    "Explore photos of packing, house shifting, office relocation and transportation services by Shivam Packers and Movers Chennai in Chennai.",
 };
 
 export default async function GalleryPage() {
@@ -21,7 +21,7 @@ export default async function GalleryPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
         <Image
           src="/alterimage.jpg"
-          alt="Shivam Packers and Movers"
+          alt="Shivam Packers and Movers Chennai"
           fill
           priority
           sizes="100vw"

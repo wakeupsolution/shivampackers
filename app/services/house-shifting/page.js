@@ -14,9 +14,9 @@
     } from "lucide-react";
 
     export const metadata = {
-    title: "House Shifting Services in Chennai | Shivam Packers and Movers",
+    title: "House Shifting Services in Chennai | Shivam Packers and Movers Chennai",
     description:
-        "Professional house shifting services in Chennai, including household packing, loading, transportation and relocation by Shivam Packers and Movers.",
+        "Professional house shifting services in Chennai, including household packing, loading, transportation and relocation by Shivam Packers and Movers Chennai.",
     };
 
     export default function HouseShiftingPage() {

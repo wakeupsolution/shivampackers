@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Bike Transportation Services in Chennai | Shivam Packers and Movers",
+  title: "Bike Transportation Services in Chennai | Shivam Packers and Movers Chennai",
   description:
     "Safe and reliable bike transportation services in Chennai. Professional motorcycle packing, loading and transportation for local and intercity relocation across India.",
 };
@@ -164,7 +164,7 @@ export default function BikeTransportationPage() {
 
               <p className="mt-6 text-base leading-8 text-gray-600">
                 Transport your motorcycle with confidence through
-                Shivam Packers and Movers Chennai. We provide
+                Shivam Packers and Movers Chennai Chennai. We provide
                 organised bike transportation services for customers
                 relocating within Chennai and to other cities across India.
               </p>

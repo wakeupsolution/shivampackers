@@ -35,7 +35,7 @@ const quickLinks = [
 const socialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/",
+    href: "https://www.facebook.com/share/1BHyTq81vQ/",
     icon: FaFacebookF,
   },
   {
@@ -67,7 +67,7 @@ export default function Footer() {
 
             <p className="text-white/75 mt-3 text-sm md:text-base">
               Make your relocation simple, safe and stress-free
-              with Shivam Packers and Movers.
+              with Shivam Packers and Movers Chennai.
             </p>
 
           </div>
@@ -98,7 +98,7 @@ export default function Footer() {
 >
   <Image
     src="/shivamlogo.png"
-    alt="Shivam Packers and Movers"
+    alt="Shivam Packers and Movers Chennai"
     width={220}
     height={80}
     className="h-auto w-[190px] object-contain"
@@ -107,7 +107,7 @@ export default function Footer() {
 </Link>
 
             <p className="text-white/75 text-sm leading-7">
-              Shivam Packers and Movers provides reliable packing,
+              Shivam Packers and Movers Chennai provides reliable packing,
               moving and transportation services. We handle every
               relocation with care, safety and professionalism.
             </p>
@@ -232,7 +232,7 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     className="text-sm text-white/75 hover:text-white leading-6"
                   >
-                    1, 6th Cross St, Thendral Nagar East,
+                    1, 6th Cross St, Thendral Nagar
                     West, Thirumullaivoyal, Avadi,
                     Tamil Nadu 600062.
                   </a>
@@ -259,6 +259,13 @@ export default function Footer() {
                     className="text-sm text-white/75 hover:text-white"
                   >
                     +91 90031 07804
+                  </a><br />
+                  
+                   <a
+                    href="tel:+917358191109"
+                    className="text-sm text-white/75 hover:text-white"
+                  >
+                    +91 73581 91109
                   </a>
 
                 </div>
@@ -303,7 +310,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-5 py-5 flex flex-col md:flex-row justify-between items-center gap-3 text-center">
 
           <p className="text-sm text-white/70">
-            © 2026 Shivam Packers and Movers. All Rights Reserved.
+            © 2026 Shivam Packers and Movers Chennai. All Rights Reserved.
           </p>
 
           <p className="flex items-center justify-center gap-2 text-sm text-white/70">

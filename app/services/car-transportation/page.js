@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Car Transportation Services in Chennai | Shivam Packers and Movers",
+  title: "Car Transportation Services in Chennai | Shivam Packers and Movers Chennai",
   description:
     "Safe and reliable car transportation services in Chennai. Professional car loading, secure vehicle transportation and delivery for local and interstate relocation across India.",
 };

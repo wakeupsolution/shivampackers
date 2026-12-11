@@ -14,12 +14,13 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Contact Us | Shivam Packers and Movers Chennai",
+  title: "Contact Us | Shivam Packers and Movers Chennai Chennai",
   description:
-    "Contact Shivam Packers and Movers Chennai for house shifting, office relocation, packing and transportation services. Call or WhatsApp us for a free quote.",
+    "Contact Shivam Packers and Movers Chennai Chennai for house shifting, office relocation, packing and transportation services. Call or WhatsApp us for a free quote.",
 };
 
 const phone = "+919003107804";
+const phone2 = "+917358191109";
 const email = "shivampackers4919@gmail.com";
 
 export default function ContactPage() {
@@ -30,7 +31,7 @@ export default function ContactPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
         <Image
           src="/alterimage.jpg"
-          alt="Shivam Packers and Movers Chennai"
+          alt="Shivam Packers and Movers Chennai Chennai"
           fill
           priority
           sizes="100vw"
@@ -88,94 +89,108 @@ export default function ContactPage() {
             {/* LEFT CONTACT DETAILS */}
             <div className="space-y-6 lg:col-span-2">
 
-              <div className="rounded-2xl bg-[#04367d] p-7 text-white sm:p-8">
-                <h3 className="text-2xl font-bold">
-                  Get In Touch With Us
-                </h3>
+  <div className="rounded-2xl bg-[#04367d] p-7 text-white sm:p-8">
+    <h3 className="text-2xl font-bold">
+      Get In Touch With Us
+    </h3>
 
-                <p className="mt-3 text-sm leading-7 text-white/75">
-                  Contact our team for moving assistance, service details
-                  and a free quotation.
-                </p>
+    <p className="mt-3 text-sm leading-7 text-white/75">
+      Contact our team for moving assistance, service details
+      and a free quotation.
+    </p>
 
-                <div className="mt-8 space-y-6">
+    <div className="mt-8 space-y-6">
 
-                  <a
-                    href={`tel:${phone}`}
-                    className="flex items-start gap-4"
-                  >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
-                      <Phone size={22} />
-                    </div>
+      {/* PHONE NUMBERS */}
+      <div className="flex items-start gap-4">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
+          <Phone size={22} />
+        </div>
 
-                    <div>
-                      <p className="text-sm text-white/60">Call Us</p>
-                      <p className="mt-1 font-semibold">
-                        +91 90031 07804
-                      </p>
-                    </div>
-                  </a>
+        <div>
+          <p className="text-sm text-white/60">Call Us</p>
 
-                  <a
-                    href={`mailto:${email}`}
-                    className="flex items-start gap-4"
-                  >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
-                      <Mail size={22} />
-                    </div>
+          <a
+            href={`tel:${phone}`}
+            className="mt-1 block font-semibold transition hover:text-red-400"
+          >
+            +91 90031 07804
+          </a>
 
-                    <div className="min-w-0">
-                      <p className="text-sm text-white/60">Email Address</p>
-                      <p className="mt-1 break-all font-semibold">
-                        {email}
-                      </p>
-                    </div>
-                  </a>
+          <a
+            href={`tel:${phone2}`}
+            className="mt-2 block font-semibold transition hover:text-red-400"
+          >
+            +91 73581 91109
+          </a>
+        </div>
+      </div>
 
-                  <div className="flex items-start gap-4">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
-                      <MapPin size={22} />
-                    </div>
+      {/* EMAIL */}
+      <a
+        href={`mailto:${email}`}
+        className="flex items-start gap-4"
+      >
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
+          <Mail size={22} />
+        </div>
 
-                    <div>
-                      <p className="text-sm text-white/60">Our Location</p>
-                      <p className="mt-1 text-sm font-medium leading-6">
-                        1, 6th Cross St, Thendral Nagar East,
-                        Thirumullaivoyal, Avadi,
-                        Tamil Nadu 600062.
-                      </p>
-                    </div>
-                  </div>
+        <div className="min-w-0">
+          <p className="text-sm text-white/60">Email Address</p>
+          <p className="mt-1 break-all font-semibold">
+            {email}
+          </p>
+        </div>
+      </a>
 
-                  <div className="flex items-start gap-4">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
-                      <Clock size={22} />
-                    </div>
+      {/* LOCATION */}
+      <div className="flex items-start gap-4">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
+          <MapPin size={22} />
+        </div>
 
-                    <div>
-                      <p className="text-sm text-white/60">Business Hours</p>
-                      <p className="mt-1 font-semibold">
-                        Monday – Sunday
-                      </p>
-                      <p className="mt-1 text-sm text-white/75">
-                        Contact us for availability.
-                      </p>
-                    </div>
-                  </div>
+        <div>
+          <p className="text-sm text-white/60">Our Location</p>
+          <p className="mt-1 text-sm font-medium leading-6">
+            1, 6th Cross St, Thendral Nagar West,
+            Thirumullaivoyal, Avadi,
+            Tamil Nadu 600062.
+          </p>
+        </div>
+      </div>
 
-                </div>
+      {/* BUSINESS HOURS */}
+      <div className="flex items-start gap-4">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-white/10 text-red-400">
+          <Clock size={22} />
+        </div>
 
-                <a
-                  href={`https://wa.me/${phone.replace("+", "")}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-9 flex w-full items-center justify-center gap-2 rounded-lg bg-[#bd1117] px-5 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#04367d]"
-                >
-                  <MessageCircle size={19} />
-                  Chat on WhatsApp
-                  <ArrowUpRight size={17} />
-                </a>
-              </div>
+        <div>
+          <p className="text-sm text-white/60">Business Hours</p>
+          <p className="mt-1 font-semibold">
+            Monday – Sunday
+          </p>
+          <p className="mt-1 text-sm text-white/75">
+            Contact us for availability.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    {/* WHATSAPP */}
+    <a
+      href={`https://wa.me/${phone.replace("+", "")}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="mt-9 flex w-full items-center justify-center gap-2 rounded-lg bg-[#bd1117] px-5 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#04367d]"
+    >
+      <MessageCircle size={19} />
+      Chat on WhatsApp
+      <ArrowUpRight size={17} />
+    </a>
+
+  </div>
 
               {/* TRUST CARD */}
               
@@ -365,7 +380,7 @@ export default function ContactPage() {
 
           <div className="overflow-hidden rounded-2xl border border-gray-200">
             <iframe
-              title="Shivam Packers and Movers Location"
+              title="Shivam Packers and Movers Chennai Location"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.436959544602!2d80.13809580000002!3d13.134814800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526313a4b1e9a3%3A0xd46968f7a0093453!2sshivam%20packers%20and%20movers%20Chennai!5e0!3m2!1sen!2sin!4v1796965972548!5m2!1sen!2sin"
               width="100%"
               height="400"

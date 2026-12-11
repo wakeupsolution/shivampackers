@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Domestic Moving Services in Chennai | Shivam Packers and Movers",
+  title: "Domestic Moving Services in Chennai | Shivam Packers and Movers Chennai",
   description:
     "Reliable domestic moving services in Chennai for household and office relocation across India. Professional packing, loading, transportation and unloading services.",
 };

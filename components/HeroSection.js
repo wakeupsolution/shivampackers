@@ -208,7 +208,7 @@ export default function HeroSection() {
 
               <Image
                 src="/Modern.png"
-                alt="Shivam Packers and Movers 3D moving truck"
+                alt="Shivam Packers and Movers Chennai 3D moving truck"
                 width={1200}
                 height={1200}
                 priority

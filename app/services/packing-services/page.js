@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Packing Services in Chennai | Shivam Packers and Movers",
+  title: "Packing Services in Chennai | Shivam Packers and Movers Chennai",
   description:
     "Professional packing services in Chennai for household and office relocation. Safe packing of furniture, appliances, electronics and valuable belongings.",
 };

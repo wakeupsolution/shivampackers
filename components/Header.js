@@ -31,7 +31,7 @@ const services = [
 const socialLinks = [
   {
     name: "Facebook",
-    href: "https://www.facebook.com/",
+    href: "https://www.facebook.com/share/1BHyTq81vQ/",
     icon: FaFacebookF,
   },
   {
@@ -148,7 +148,7 @@ export default function Header() {
             >
               <img
                 src="/shivamlogo.png"
-                alt="Shivam Packers and Movers"
+                alt="Shivam Packers and Movers Chennai"
                 className="w-[auto] md:w-[auto] h-[90px] object-contain"
               />
             </Link>

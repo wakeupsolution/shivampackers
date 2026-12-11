@@ -40,7 +40,7 @@ export default function ContactSection() {
     e.preventDefault();
 
     const whatsappMessage = `
-Hello Shivam Packers and Movers!
+Hello Shivam Packers and Movers Chennai!
 
 I would like to enquire about your moving services.
 
