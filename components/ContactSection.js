@@ -14,15 +14,15 @@ import {
   MessageCircle,
   Package,
 } from "lucide-react";
-
+import {handleSubmit} from "@/app/lib/handleSubmit";
 export default function ContactSection() {
   const [form, setForm] = useState({
     name: "",
     phone: "",
     email: "",
     service: "",
-    pickup: "",
-    delivery: "",
+    from: "",
+    to: "",
     date: "",
     message: "",
   });
@@ -36,32 +36,7 @@ export default function ContactSection() {
     });
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
 
-    const whatsappMessage = `
-Hello Shivam Packers and Movers Chennai!
-
-I would like to enquire about your moving services.
-
-Name: ${form.name}
-Phone: ${form.phone}
-Email: ${form.email}
-Service: ${form.service}
-Pickup Location: ${form.pickup}
-Delivery Location: ${form.delivery}
-Moving Date: ${form.date}
-
-Message: ${form.message}
-`;
-
-    const whatsappURL = `https://wa.me/919003107804?text=${encodeURIComponent(
-      whatsappMessage,
-    )}`;
-
-    window.open(whatsappURL, "_blank");
-    setSubmitted(true);
-  };
 
   const inputClass =
     "w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 text-sm text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-[#04367d] focus:ring-4 focus:ring-blue-900/5";
@@ -224,8 +199,11 @@ Message: ${form.message}
                 through WhatsApp.
               </p>
             </div>
-
-            <form onSubmit={handleSubmit} className="space-y-5">
+   <form
+                  onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}
+                  className="space-y-6"
+                >
+        
               {/* Name and Phone */}
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
@@ -311,9 +289,9 @@ Message: ${form.message}
 
                   <input
                     type="text"
-                    name="pickup"
+                    name="from"
                     placeholder="Moving from"
-                    value={form.pickup}
+                    value={form.from}
                     onChange={updateForm}
                     className={inputClass}
                     required
@@ -327,9 +305,9 @@ Message: ${form.message}
 
                   <input
                     type="text"
-                    name="delivery"
+                    name="to"
                     placeholder="Moving to"
-                    value={form.delivery}
+                    value={form.to}
                     onChange={updateForm}
                     className={inputClass}
                     required
@@ -374,7 +352,7 @@ Message: ${form.message}
                 type="submit"
                 className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[#bd1117] px-6 py-4 text-sm font-bold text-white shadow-lg shadow-red-900/10 transition hover:-translate-y-1 hover:bg-[#04367d]"
               >
-                Send Enquiry on WhatsApp
+                Send Enquiry 
                 <ArrowRight
                   size={19}
                   className="transition group-hover:translate-x-1"

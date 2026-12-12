@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -12,12 +13,12 @@ import {
   ShieldCheck,
   Headphones,
 } from "lucide-react";
-
-export const metadata = {
-  title: "Contact Us | Shivam Packers and Movers Chennai Chennai",
-  description:
-    "Contact Shivam Packers and Movers Chennai Chennai for house shifting, office relocation, packing and transportation services. Call or WhatsApp us for a free quote.",
-};
+import {handleSubmit}  from "@/app/lib/handleSubmit";
+// export const metadata = {
+//   title: "Contact Us | Shivam Packers and Movers Chennai Chennai",
+//   description:
+//     "Contact Shivam Packers and Movers Chennai Chennai for house shifting, office relocation, packing and transportation services. Call or WhatsApp us for a free quote.",
+// };
 
 const phone = "+919003107804";
 const phone2 = "+917358191109";
@@ -214,12 +215,10 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              <form
-                action={`https://wa.me/${phone.replace("+", "")}`}
-                method="get"
-                target="_blank"
-                className="space-y-5"
-              >
+             <form
+                  onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}
+                  className="space-y-6"
+                >
                 <input
                   type="hidden"
                   name="text"
@@ -300,7 +299,7 @@ export default function ContactPage() {
                     </label>
                     <input
                       type="text"
-                      name="pickup"
+                      name="from"
                       placeholder="From location"
                       required
                       className="w-full rounded-lg border border-gray-200 px-4 py-3.5 text-sm outline-none transition focus:border-[#04367d] focus:ring-2 focus:ring-[#04367d]/10"
@@ -313,7 +312,7 @@ export default function ContactPage() {
                     </label>
                     <input
                       type="text"
-                      name="delivery"
+                      name="to"
                       placeholder="To location"
                       required
                       className="w-full rounded-lg border border-gray-200 px-4 py-3.5 text-sm outline-none transition focus:border-[#04367d] focus:ring-2 focus:ring-[#04367d]/10"
@@ -350,7 +349,7 @@ export default function ContactPage() {
                   type="submit"
                   className="flex w-full items-center justify-center gap-3 rounded-lg bg-[#bd1117] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#04367d]"
                 >
-                  Send Enquiry on WhatsApp
+                  Send Enquiry 
                   <ArrowUpRight size={19} />
                 </button>
 

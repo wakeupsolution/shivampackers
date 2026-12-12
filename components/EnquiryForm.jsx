@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Send, CalendarDays } from "lucide-react";
-
+import {handleSubmit} from "@/app/lib/handleSubmit"
 const WHATSAPP_NUMBER = "919003107804";
 
 export default function EnquiryForm({ service, area }) {
@@ -23,44 +23,16 @@ export default function EnquiryForm({ service, area }) {
     });
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setError("");
 
-    if (!/^[0-9+\-\s()]{10,15}$/.test(form.phone)) {
-      setError("Please enter a valid mobile number.");
-      return;
-    }
-
-    const message = `
-Hello Shivam Packers and Movers Chennai,
-
-I would like to enquire about your service.
-
-Service: ${service.name}
-Area: ${area}
-
-Name: ${form.name}
-Mobile: ${form.phone}
-Moving From: ${form.from}
-Moving To: ${form.to}
-Moving Date: ${form.date || "Not decided"}
-
-Please contact me.
-    `;
-
-    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-      message
-    )}`;
-
-    window.open(whatsappURL, "_blank", "noopener,noreferrer");
-  };
 
   const inputClass =
     "w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-800 placeholder:text-slate-400 outline-none transition focus:border-blue-600 focus:ring-4 focus:ring-blue-100";
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-4">
+     <form
+                  onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}
+                  className="space-y-6"
+                >
 
       <input
         type="text"
@@ -134,7 +106,7 @@ Please contact me.
       </button>
 
       <p className="text-center text-xs leading-5 text-slate-400">
-        Your enquiry will open directly in WhatsApp.
+        Your enquiry will open directly in Email.
       </p>
 
     </form>
