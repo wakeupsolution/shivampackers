@@ -28,7 +28,7 @@ const services = [
 const quickLinks = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
-  { name: "Our Services", href: "/services" },
+  
   { name: "Gallery", href: "/gallery" },
   { name: "Contact Us", href: "/contact" },
 ];
