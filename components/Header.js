@@ -26,6 +26,7 @@ const services = [
   { name: "Domestic Moving", href: "/services/domestic-moving" },
   { name: "Bike Transportation", href: "/services/bike-transportation" },
   { name: "Car Transportation", href: "/services/car-transportation" },
+  { name: "Sharing and Loading", href: "/services/sharing-loading" },
 ];
 
 const socialLinks = [

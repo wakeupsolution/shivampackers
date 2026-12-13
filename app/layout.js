@@ -25,6 +25,12 @@ export const metadata = {
     index: true,
     follow: true,
   },
+
+    icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
 };
 
 const businessSchema = {
