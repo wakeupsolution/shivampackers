@@ -122,7 +122,7 @@ export default  async function Home() {
             </p>
 
             <h3 className="text-2xl sm:text-3xl font-extrabold mt-2">
-              Every Move Matters.
+             
             </h3>
           </div>
 
