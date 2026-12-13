@@ -47,7 +47,7 @@ export default function HeroSection() {
       <div
   className="absolute inset-y-0 left-0 z-0 w-full lg:w-[100%]"
   style={{
-    backgroundImage: "url('/home-bg.jpg')",
+    backgroundImage: "url('/home-bg.webp')",
     backgroundSize: "cover",
     backgroundPosition: "center",
     backgroundRepeat: "no-repeat",
@@ -207,7 +207,7 @@ export default function HeroSection() {
             <div className="relative z-10 w-full max-w-[760px] lg:ml-[-35px] hero-truck-wrap">
 
               <Image
-                src="/Modern.png"
+                src="/Modern.webp"
                 alt="Shivam Packers and Movers Chennai 3D moving truck"
                 width={1200}
                 height={1200}

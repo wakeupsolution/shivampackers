@@ -27,7 +27,7 @@ export default function AboutPage() {
 
   {/* Background Image */}
   <Image
-    src="/alterimage.jpg"
+    src="/alterimage.webp"
     alt="About V1 Packers and Movers Chennai"
     fill
     priority
@@ -195,7 +195,7 @@ export default function AboutPage() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-[28px]">
 
                 <Image
-                  src="/aboutimage.jpg"
+                  src="/aboutimage.webp"
                   alt="Shivam Packers and Movers Chennai Chennai"
                   fill
                   priority

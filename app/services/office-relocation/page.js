@@ -29,7 +29,7 @@ export default function OfficeRelocationPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Office relocation services in Chennai"
           fill
           priority
@@ -102,7 +102,7 @@ export default function OfficeRelocationPage() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-[25px] bg-gray-100">
 
                 <Image
-                  src="/office-relocation-1.jpg"
+                  src="/office-relocation-1.webp"
                   alt="Professional office furniture packing and relocation"
                   fill
                   priority

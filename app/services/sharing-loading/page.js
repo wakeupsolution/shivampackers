@@ -29,7 +29,7 @@ export default function SharingLoadingPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Sharing and loading services in Chennai"
           fill
           priority
@@ -107,7 +107,7 @@ export default function SharingLoadingPage() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-[25px] bg-gray-100">
 
                 <Image
-                  src="/sharing-loading1.jpg"
+                  src="/sharing-loading1.webp"
                   alt="Professional goods sharing and loading services"
                   fill
                   priority

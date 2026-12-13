@@ -31,7 +31,7 @@ export default function ContactPage() {
       {/* BANNER */}
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Shivam Packers and Movers Chennai Chennai"
           fill
           priority

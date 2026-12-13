@@ -148,7 +148,7 @@ export default function Header() {
               className="flex items-center shrink-0"
             >
               <img
-                src="/shivamlogo.png"
+                src="/shivamlogo.webp"
                 alt="Shivam Packers and Movers Chennai"
                 className="w-[auto] md:w-[auto] h-[90px] object-contain"
               />

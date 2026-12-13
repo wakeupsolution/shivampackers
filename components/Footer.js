@@ -98,7 +98,7 @@ export default function Footer() {
   className="mb-5 inline-flex rounded-xl bg-white p-3"
 >
   <Image
-    src="/shivamlogo.png"
+    src="/shivamlogo.webp"
     alt="Shivam Packers and Movers Chennai"
     width={220}
     height={80}
@@ -325,7 +325,7 @@ export default function Footer() {
     className="inline-flex items-center"
   >
     <Image
-      src="/wakeup.png"
+      src="/wakeup.webp"
       alt="WakeUp Solution"
       width={130}
       height={40}

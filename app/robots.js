@@ -31,8 +31,11 @@ export default function robots() {
       },
     ],
 
-    sitemap: "https://www.shivampackers.com//sitemap.xml",
+    sitemap: [
+      "https://www.shivampackers.com/sitemap.xml",
+      "https://www.shivampackers.com/image-sitemap.xml",
+    ],
 
-    host: "https://www.shivampackers.com//",
+    host: "https://www.shivampackers.com",
   };
 }

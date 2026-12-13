@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation";
-import {
-  services,
-} from "@/app/data/services";
+
+import { services } from "@/app/data/services";
 
 import {
   areas,
@@ -21,9 +20,21 @@ import {
   ArrowRight,
   Phone,
   Truck,
-  CheckCircle2,
 } from "lucide-react";
 
+/* =========================================
+   SERVICE IMAGES
+========================================= */
+
+const serviceImages = {
+  "bike-transportation": "/bike-transportation-1.webp",
+  "car-transportation": "/car-transportation-1.webp",
+  "domestic-moving": "/domestic-moving-1.webp",
+  "house-shifting": "/house-shifting-1.webp",
+  "office-relocation": "/office-relocation-1.webp",
+  "packing-services": "/packing-services-1.webp",
+  "sharing-loading": "/sharing-loading1.webp",
+};
 
 /* =========================================
    SEO METADATA
@@ -59,7 +70,6 @@ export function makeMetadata(serviceSlug, areaParam) {
   };
 }
 
-
 /* =========================================
    STATIC AREA PARAMETERS
 ========================================= */
@@ -69,7 +79,6 @@ export function generateAreaParams() {
     area: areaSlug(area),
   }));
 }
-
 
 /* =========================================
    TRUST HIGHLIGHTS
@@ -98,7 +107,6 @@ const highlights = [
   },
 ];
 
-
 /* =========================================
    MAIN SERVICE LANDING PAGE
 ========================================= */
@@ -117,24 +125,21 @@ export default function ServiceLandingPage({
     notFound();
   }
 
-  const image = `/images/services/${serviceSlug}.webp`;
+  // Get image directly from public folder
+  const image =
+    serviceImages[serviceSlug] || "/aboutimage.webp";
 
   return (
     <main className="overflow-hidden bg-white">
 
-      {/* =====================================
-          SECTION 1 - HERO + ENQUIRY FORM
-      ===================================== */}
+      {/* SECTION 1 - HERO + ENQUIRY FORM */}
 
       <ServiceHero
         service={service}
         area={area}
       />
 
-
-      {/* =====================================
-          SECTION 2 - TRUST HIGHLIGHTS
-      ===================================== */}
+      {/* SECTION 2 - TRUST HIGHLIGHTS */}
 
       <section className="relative z-10 mx-auto -mt-2 max-w-7xl px-5 lg:px-8">
 
@@ -175,10 +180,7 @@ export default function ServiceLandingPage({
 
       </section>
 
-
-      {/* =====================================
-          SECTION 3 - SERVICE CONTENT + IMAGE
-      ===================================== */}
+      {/* SECTION 3 - SERVICE CONTENT + IMAGE */}
 
       <div className="pt-10 lg:pt-16">
 
@@ -190,14 +192,9 @@ export default function ServiceLandingPage({
 
       </div>
 
-
-      {/* =====================================
-          SECTION 4 - CONTACT BANNER
-      ===================================== */}
+      {/* SECTION 4 - CONTACT BANNER */}
 
       <section className="relative overflow-hidden bg-[#04367d]">
-
-        {/* Background decoration */}
 
         <div className="absolute -right-20 -top-32 h-96 w-96 rounded-full border-[50px] border-white/5" />
 
@@ -216,23 +213,17 @@ export default function ServiceLandingPage({
             </div>
 
             <h2 className="mt-5 text-3xl font-black leading-tight text-white sm:text-4xl">
-
               Need Help With Your{" "}
-
               <span className="text-blue-200">
                 {service.name}?
               </span>
-
             </h2>
 
             <p className="mt-4 max-w-xl text-sm leading-7 text-blue-100 sm:text-base">
-
               Contact Shivam Packers and Movers Chennai to discuss your moving requirements in {area} and across India.
-
             </p>
 
           </div>
-
 
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:min-w-[260px]">
 
@@ -240,25 +231,17 @@ export default function ServiceLandingPage({
               href="tel:+919003107804"
               className="flex items-center justify-center gap-3 rounded-xl bg-white px-7 py-4 text-sm font-extrabold text-[#04367d] shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
             >
-
               <Phone size={19} />
-
               +91 90031 07804
-
               <ArrowRight size={17} />
-
             </a>
-
 
             <a
               href="tel:+917358191109"
               className="flex items-center justify-center gap-3 rounded-xl border border-white/40 bg-white/10 px-7 py-4 text-sm font-extrabold text-white transition hover:bg-white/20"
             >
-
               <Phone size={19} />
-
               +91 73581 91109
-
             </a>
 
           </div>
@@ -267,24 +250,14 @@ export default function ServiceLandingPage({
 
       </section>
 
+      {/* SECTION 5 - FAQ */}
 
-      {/* =====================================
-          SECTION 5 - FAQ
-      ===================================== */}
+      <ServiceFAQ
+        service={service}
+        area={area}
+      />
 
-      <div className="py-0 lg:py-0">
-
-        <ServiceFAQ
-          service={service}
-          area={area}
-        />
-
-      </div>
-
-
-      {/* =====================================
-          SECTION 6 - ALL 20 AREA LINKS
-      ===================================== */}
+      {/* SECTION 6 - ALL AREA LINKS */}
 
       <div className="border-t border-slate-100 bg-white">
 
@@ -295,8 +268,6 @@ export default function ServiceLandingPage({
 
       </div>
 
-
-      
     </main>
   );
 }

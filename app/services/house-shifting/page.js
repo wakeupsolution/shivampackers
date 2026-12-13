@@ -33,7 +33,7 @@
             {/* Background Image */}
 
             <Image
-            src="/alterimage.jpg"
+            src="/alterimage.webp"
             alt="House shifting services in Chennai"
             fill
             priority
@@ -113,7 +113,7 @@
                 <div className="relative aspect-[5/4] overflow-hidden rounded-[25px] bg-gray-100">
 
                     <Image
-                    src="/house-shifting-1.jpg"
+                    src="/house-shifting-1.webp"
                     alt="Household packing and shifting services"
                     fill
                     priority

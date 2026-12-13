@@ -28,7 +28,7 @@ const services = [
     description:
       "Safe and reliable household relocation with professional packing and careful handling.",
     image:
-      "/house-shifting-1.jpg",
+      "/house-shifting-1.webp",
     href: "/services/house-shifting",
   },
   {
@@ -37,7 +37,7 @@ const services = [
     description:
       "Organised office moving solutions designed to minimise business downtime.",
     image:
-      "/office-relocation-1.jpg",
+      "/office-relocation-1.webp",
     href: "/services/office-relocation",
   },
   {
@@ -46,7 +46,7 @@ const services = [
     description:
       "Quality packing materials and professional packing for complete item protection.",
     image:
-      "/packing-services-1.jpg",
+      "/packing-services-1.webp",
     href: "/services/packing-services",
   },
   {
@@ -55,7 +55,7 @@ const services = [
     description:
       "Dependable relocation services connecting cities and destinations across India.",
     image:
-      "/domestic-moving-1.jpg",
+      "/domestic-moving-1.webp",
     href: "/services/domestic-moving",
   },
   {
@@ -64,7 +64,7 @@ const services = [
     description:
       "Secure two-wheeler transportation with careful packing and handling.",
     image:
-      "/bike-transportation-1.jpg",
+      "/bike-transportation-1.webp",
     href: "/services/bike-transportation",
   },
   {
@@ -73,7 +73,7 @@ const services = [
     description:
       "Professional vehicle transportation with attention to safety and delivery.",
     image:
-      "/car-transportation-1.jpg",
+      "/car-transportation-1.webp",
     href: "/services/car-transportation",
   },
 ];
@@ -105,7 +105,7 @@ export default  async function Home() {
         <div className="relative h-[380px] sm:h-[480px] lg:h-[520px] rounded-[28px] overflow-hidden shadow-2xl">
 
           <Image
-            src="aboutimage.jpg"
+            src="aboutimage.webp"
             alt="Shivam Packers and Movers Chennai Chennai relocation service"
             fill
             unoptimized

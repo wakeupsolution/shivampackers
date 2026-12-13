@@ -20,7 +20,7 @@ export default async function GalleryPage() {
       {/* PAGE BANNER */}
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Shivam Packers and Movers Chennai"
           fill
           priority

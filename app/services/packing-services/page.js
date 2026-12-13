@@ -29,7 +29,7 @@ export default function PackingServicesPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Professional packing services in Chennai"
           fill
           priority
@@ -102,7 +102,7 @@ export default function PackingServicesPage() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-[25px] bg-gray-100">
 
                 <Image
-                  src="/packing-services-1.jpg"
+                  src="/packing-services-1.webp"
                   alt="Professional household packing and packaging services"
                   fill
                   priority

@@ -29,7 +29,7 @@ export default function CarTransportationPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Car transportation services in Chennai"
           fill
           priority
@@ -102,7 +102,7 @@ export default function CarTransportationPage() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-[25px] bg-gray-100">
 
                 <Image
-                  src="/car-transportation-1.jpg"
+                  src="/car-transportation-1.webp"
                   alt="Professional car transportation and vehicle relocation"
                   fill
                   priority

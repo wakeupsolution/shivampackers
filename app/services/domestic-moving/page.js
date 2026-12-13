@@ -29,7 +29,7 @@ export default function DomesticMovingPage() {
       <section className="relative flex h-[300px] items-center overflow-hidden bg-[#04367d]">
 
         <Image
-          src="/alterimage.jpg"
+          src="/alterimage.webp"
           alt="Domestic moving services in Chennai"
           fill
           priority
@@ -102,7 +102,7 @@ export default function DomesticMovingPage() {
               <div className="relative aspect-[5/4] overflow-hidden rounded-[25px] bg-gray-100">
 
                 <Image
-                  src="/domestic-moving-1.jpg"
+                  src="/domestic-moving-1.webp"
                   alt="Domestic household relocation and transportation"
                   fill
                   priority
