@@ -105,7 +105,7 @@ export default  async function Home() {
         <div className="relative h-[380px] sm:h-[480px] lg:h-[520px] rounded-[28px] overflow-hidden shadow-2xl">
 
           <Image
-            src="aboutimage.webp"
+            src="/aboutimage.webp"
             alt="Shivam Packers and Movers Chennai Chennai relocation service"
             fill
             unoptimized
@@ -122,7 +122,7 @@ export default  async function Home() {
             </p>
 
             <h3 className="text-2xl sm:text-3xl font-extrabold mt-2">
-             
+              Every Move Matters.
             </h3>
           </div>
 
@@ -352,7 +352,7 @@ export default  async function Home() {
                     src={service.image}
                     alt={service.title}
                     fill
-                    unoptimized
+                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-110 transition-transform duration-700"
                   />
 
