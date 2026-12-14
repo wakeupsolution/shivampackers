@@ -6,12 +6,12 @@ import FloatingIcons from "@/components/FloatingIcons";
 
 export const metadata = {
   title: {
-    default: "Shivam Packers and Movers Chennai",
+       default: "Shivam Packers and Movers Chennai | All India Shifting",
     template: "%s | Shivam Packers and Movers Chennai",
   },
 
   description:
-    "Shivam Packers and Movers Chennai provides professional house shifting, office relocation, packing, bike and car transportation services.",
+    "Shivam Packers and Movers Chennai offers home shifting, office relocation, packing, bike and car transport across India. Call 90031 07804 for a free quote.",
 
   metadataBase: new URL("https://www.shivampackers.com/"),
 
