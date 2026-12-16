@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingIcons from "@/components/FloatingIcons";
+import PhoneCallTracking from "@/components/PhoneCallTracking";
 
 import { GoogleTagManager } from "@next/third-parties/google";
 
@@ -57,6 +58,8 @@ export default function RootLayout({ children }) {
       <GoogleTagManager gtmId="GTM-MMJHFZPT" />
 
       <body>
+        <PhoneCallTracking />
+
         <Header />
 
         {children}
