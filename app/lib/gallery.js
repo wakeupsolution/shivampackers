@@ -1,9 +1,8 @@
-
 export async function getGalleryImages() {
   try {
     const apiUrl = process.env.MEDIA_API_URL;
     const websiteCode = process.env.WEBSITE_CODE;
-    const domain = process.env.NEXT_PUBLIC_WEBSITE_DOMAIN;
+    const domain = process.env.WEBSITE_DOMAIN;
 
     if (!apiUrl || !websiteCode || !domain) {
       console.error("Gallery configuration missing");

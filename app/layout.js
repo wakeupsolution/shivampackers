@@ -3,10 +3,13 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingIcons from "@/components/FloatingIcons";
+import PhoneCallTracking from "@/components/PhoneCallTracking";
+
+import { GoogleTagManager } from "@next/third-parties/google";
 
 export const metadata = {
   title: {
-       default: "Shivam Packers and Movers Chennai | All India Shifting",
+    default: "Shivam Packers and Movers Chennai | All India Shifting",
     template: "%s | Shivam Packers and Movers Chennai",
   },
 
@@ -26,7 +29,7 @@ export const metadata = {
     follow: true,
   },
 
-    icons: {
+  icons: {
     icon: "/favicon.webp",
     shortcut: "/favicon.webp",
     apple: "/favicon.webp",
@@ -50,7 +53,13 @@ const businessSchema = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en-IN">
+
+      {/* Google Tag Manager */}
+      <GoogleTagManager gtmId="GTM-MMJHFZPT" />
+
       <body>
+        <PhoneCallTracking />
+
         <Header />
 
         {children}
@@ -59,6 +68,7 @@ export default function RootLayout({ children }) {
 
         <FloatingIcons />
 
+        {/* Business Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
