@@ -159,7 +159,7 @@ export default function HeroSection() {
               </Link>
 
               <Link
-                href="/services"
+                href="/services/house-shifting"
                 className="flex items-center gap-3 rounded-full border border-[#04367d]/30 bg-white/80 px-7 py-4 text-sm font-bold text-[#04367d] transition-all duration-300 hover:bg-[#04367d] hover:text-white sm:text-base"
               >
                 Explore Services

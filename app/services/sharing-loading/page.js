@@ -56,14 +56,7 @@ export default function SharingLoadingPage() {
               Home
             </Link>
 
-            <ChevronRight size={15} />
-
-            <Link
-              href="/services"
-              className="transition hover:text-white"
-            >
-              Services
-            </Link>
+         
 
             <ChevronRight size={15} />
 
