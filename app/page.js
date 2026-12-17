@@ -13,10 +13,10 @@ import {
   Award,
 } from "lucide-react";
 import HeroSection from "@/components/HeroSection";
-import VideoReels from "@/components/VideoReels";
 import ContactSection from "@/components/ContactSection";
 import HomeSection from "@/components/HomeSection";
 import GoogleReviews from "@/components/googleReview";
+import VideosSection from "@/components/VideosSection"
 export const dynamic = "force-dynamic";
 
 export const revalidate = 0;
@@ -495,7 +495,7 @@ export default async function Home() {
         </div>
       </section>
       <GoogleReviews />
-      <VideoReels />
+      <VideosSection />
       <ContactSection />
       <HomeSection />
     </main>
