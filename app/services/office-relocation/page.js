@@ -56,7 +56,7 @@ export default function OfficeRelocationPage() {
             <ChevronRight size={15} />
 
             <Link
-              href="/services"
+              href="/house-shifting"
               className="transition hover:text-white"
             >
               Services

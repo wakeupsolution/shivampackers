@@ -35,7 +35,7 @@ export default function ServiceFAQ({ service, area }) {
       title: "Confirm Locations",
       description: "Keep your pickup and delivery addresses ready.",
     },
-  ];
+  ];      
 
   return (
     <section className="relative overflow-hidden bg-[#f3f7fd] py-16 sm:py-20">

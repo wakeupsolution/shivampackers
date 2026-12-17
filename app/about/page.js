@@ -325,7 +325,7 @@ export default function AboutPage() {
                 </div>
 
                 <Link
-                  href="/services"
+                  href="/house-shifting"
                   className="mt-10 inline-flex items-center gap-3 rounded-xl bg-white px-6 py-4 text-sm font-bold text-[#04367d] transition hover:bg-[#bd1117] hover:text-white"
                 >
                   Explore Our Services

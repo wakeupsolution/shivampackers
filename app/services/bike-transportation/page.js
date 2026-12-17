@@ -53,16 +53,7 @@ export default function BikeTransportationPage() {
               Home
             </Link>
 
-            <ChevronRight size={15} />
-
-            <Link
-              href="/services"
-              className="transition hover:text-white"
-            >
-              Services
-            </Link>
-
-            <ChevronRight size={15} />
+<ChevronRight size={15} />
 
             <span className="font-semibold text-white">
               Bike Transportation
