@@ -13,7 +13,7 @@ export const areas = [
   "Avadi IAF",
   "Pattabiram",
   "Veppampattu",
-  "Poothamali",
+  "Poonamallee",
   "Ayyappakkam",
   "Vellanur",
   "Korattur",
